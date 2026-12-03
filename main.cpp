@@ -40,7 +40,8 @@ public:
     int GetR() { return this->Real; }
     int GetI() { return this->Imag; }
 
-    Complex AddComplex(Complex c);
+    // Complex AddComplex(Complex c);
+    Complex operator + (Complex c);
 };
 
 
@@ -52,11 +53,21 @@ int main()
 
 
 //! Method Implementation
-Complex Complex :: AddComplex(Complex c)
-    {
-        Complex temp;
-        temp.Real = this -> Real + c.Real;
-        temp.Imag = this -> Imag + c.Imag;
+//? we will replace the below method implementation with operator overloading
+// Complex Complex :: AddComplex(Complex c)
+//     {
+//         Complex temp;
+//         temp.Real = this -> Real + c.Real;
+//         temp.Imag = this -> Imag + c.Imag;
 
-        return temp;
-    }
+//         return temp;
+//     }
+
+Complex Complex :: operator +(Complex c)
+{
+    Complex temp;
+    temp.Real = this -> Real + c.Real;
+    temp.Imag = this -> Imag + c.Imag;
+
+    return temp;
+}
