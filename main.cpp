@@ -95,8 +95,7 @@ Complex Complex :: operator ++ (int dummy)
     Complex old;
     old = *this;
 
-    this -> Real++;
-    this -> Imag++;
+    ++(*this);
 
     return old;
 }
