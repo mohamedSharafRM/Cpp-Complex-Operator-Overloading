@@ -42,12 +42,13 @@ public:
 
     // Complex AddComplex(Complex c);
     Complex operator + (Complex c);
+    Complex operator + (int m);
 };
 
 
 int main()
 {
-    
+    Complex c1(3, 4);
     return 0;
 }
 
@@ -68,6 +69,15 @@ Complex Complex :: operator +(Complex c)
     Complex temp;
     temp.Real = this -> Real + c.Real;
     temp.Imag = this -> Imag + c.Imag;
+
+    return temp;
+}
+
+Complex Complex :: operator + (int m)
+{
+    Complex temp;
+    temp.Real = this -> Real + m;
+    temp.Imag = this -> Imag + m;
 
     return temp;
 }
