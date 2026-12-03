@@ -40,6 +40,7 @@ public:
     int GetR() { return this->Real; }
     int GetI() { return this->Imag; }
 
+    Complex AddComplex(Complex c);
 };
 
 
@@ -51,3 +52,11 @@ int main()
 
 
 //! Method Implementation
+Complex Complex :: AddComplex(Complex c)
+    {
+        Complex temp;
+        temp.Real = this -> Real + c.Real;
+        temp.Imag = this -> Imag + c.Imag;
+
+        return temp;
+    }
