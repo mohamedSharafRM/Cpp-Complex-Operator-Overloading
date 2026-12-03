@@ -76,9 +76,7 @@ Complex Complex :: operator +(Complex c)
 
 Complex Complex :: operator + (int m)
 {
-    Complex temp;
-    temp.Real = this -> Real + m;
-    temp.Imag = this -> Imag;
+    Complex temp(this -> Real + m, this -> Imag);
 
     return temp;
 }
