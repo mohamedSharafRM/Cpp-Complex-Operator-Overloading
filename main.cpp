@@ -66,10 +66,11 @@ int main()
 
 Complex Complex :: operator +(Complex c)
 {
-    Complex temp;
-    temp.Real = this -> Real + c.Real;
-    temp.Imag = this -> Imag + c.Imag;
+    // Complex temp;
+    // temp.Real = this -> Real + c.Real;
+    // temp.Imag = this -> Imag + c.Imag;
 
+    Complex temp(this -> Real + c.Real, this -> Imag + c.Imag);
     return temp;
 }
 
