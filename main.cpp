@@ -44,6 +44,7 @@ public:
     Complex operator + (Complex c);
     Complex operator + (int m);
     Complex operator ++();
+    Complex operator ++(int dummy);
 };
 
 
@@ -87,4 +88,15 @@ Complex Complex :: operator ++ ()
     this -> Real++;
     this -> Imag++;
     return *this;
+}
+
+Complex Complex :: operator ++ (int dummy)
+{
+    Complex old;
+    old = *this;
+
+    this -> Real++;
+    this -> Imag++;
+
+    return old;
 }
