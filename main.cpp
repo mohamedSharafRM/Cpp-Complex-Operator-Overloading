@@ -45,6 +45,7 @@ public:
     Complex operator + (int m);
     Complex operator ++();
     Complex operator ++(int dummy);
+    int operator == (Complex c);
 };
 
 
@@ -98,4 +99,15 @@ Complex Complex :: operator ++ (int dummy)
     ++(*this);
 
     return old;
+}
+
+int Complex :: operator == (Complex c)
+{
+    int result = 0;
+    if(this -> Real == c.Real && this -> Imag == c.Imag)
+    {
+        result = 1;
+    }
+
+    return result;
 }
