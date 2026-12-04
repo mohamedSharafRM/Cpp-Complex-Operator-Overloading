@@ -47,6 +47,8 @@ public:
     Complex operator ++(int dummy);
     int operator == (Complex c);
     Complex& operator = (Complex& c); 
+
+    friend Complex operator + (int n , Complex c);
 };
 
 
@@ -125,8 +127,8 @@ Complex& Complex :: operator = (Complex& c)
 Complex operator + (int n , Complex c)
 {
     Complex temp;
-    temp.SetR(n + c.GetR());
-    temp.SetI(c.GetI());
-
+    temp.Real = n + c.Real;
+    temp.Imag = c.Imag;
+    
     return temp;
 }
