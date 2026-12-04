@@ -49,6 +49,7 @@ public:
     Complex& operator = (Complex& c); 
 
     friend Complex operator + (int n , Complex c);
+        operator int();
 };
 
 
@@ -127,4 +128,9 @@ Complex& Complex :: operator = (Complex& c)
 Complex operator + (int n , Complex c)
 {
     return (c + n);
+}
+
+    Complex :: operator int()
+{
+    return this -> Real;
 }
