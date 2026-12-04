@@ -46,6 +46,7 @@ public:
     Complex operator ++();
     Complex operator ++(int dummy);
     int operator == (Complex c);
+    Complex& operator = (Complex& c); 
 };
 
 
@@ -110,4 +111,13 @@ int Complex :: operator == (Complex c)
     }
 
     return result;
+}
+
+Complex& Complex :: operator = (Complex& c)
+{
+    this -> Real = c.Real;
+    this -> Imag = c.Imag;
+
+    return *this;
+    //OR return c; (this will return the reference of the passed object)
 }
