@@ -121,3 +121,12 @@ Complex& Complex :: operator = (Complex& c)
     return *this;
     //OR return c; (this will return the reference of the passed object)
 }
+
+Complex operator + (int n , Complex c)
+{
+    Complex temp;
+    temp.SetR(n + c.GetR());
+    temp.SetI(c.GetI());
+
+    return temp;
+}
