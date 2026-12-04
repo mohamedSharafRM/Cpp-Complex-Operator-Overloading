@@ -126,9 +126,5 @@ Complex& Complex :: operator = (Complex& c)
 
 Complex operator + (int n , Complex c)
 {
-    Complex temp;
-    temp.Real = n + c.Real;
-    temp.Imag = c.Imag;
-    
-    return temp;
+    return (c + n);
 }
